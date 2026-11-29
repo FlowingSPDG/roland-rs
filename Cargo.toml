@@ -3,7 +3,7 @@ members = ["core"]
 resolver = "2"
 
 [workspace.package]
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "MIT"
 authors = ["Shugo Kawamura"]
@@ -14,17 +14,25 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 authors.workspace = true
-description = "Rust library for Roland VR-6HD / V-160HD / V-60HD remote control (std environment)"
-repository = "https://github.com/FlowingSPDG/roland-rs"
+description = "Rust library for Roland VR-6HD / V-160HD / V-60HD / V-1-4K remote control (std environment)"
+repository = "https://github.com/MikanseiLaboratory/roland-rs"
 
 [features]
 default = []
 tokio = ["dep:tokio"]
 
 [dependencies]
-roland-core = { path = "core", version = "0.1.0" }
+roland-core = { path = "core", version = "0.2.0" }
 tokio = { version = "1", optional = true, default-features = false, features = ["io-util", "macros", "net", "rt", "rt-multi-thread", "time"] }
 
 [[example]]
 name = "v60hd_hwcheck"
+required-features = ["tokio"]
+
+[[example]]
+name = "v14k_hwcheck"
+required-features = ["tokio"]
+
+[[example]]
+name = "v14k_soak"
 required-features = ["tokio"]

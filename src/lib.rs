@@ -1,7 +1,8 @@
 //! Rust library for Roland video switcher remote control
 //!
-//! High-level Telnet API for Roland VR-6HD, V-160HD, and V-60HD (std environment).
-//! Enable the `tokio` feature for [`AsyncTelnetClient`] and [`AsyncV60HdClient`].
+//! High-level Telnet API for Roland VR-6HD, V-160HD, V-60HD and V-1-4K (std
+//! environment). Enable the `tokio` feature for [`AsyncTelnetClient`],
+//! [`AsyncV60HdClient`] and [`AsyncV14kClient`].
 
 pub use roland_core::*;
 
@@ -10,6 +11,9 @@ pub use sync_client::TelnetClient;
 
 mod v60hd_client;
 pub use v60hd_client::V60HdClient;
+
+mod v14k_client;
+pub use v14k_client::{V14kClient, V14kError};
 
 #[cfg(feature = "tokio")]
 mod async_client;
@@ -20,6 +24,11 @@ pub use async_client::AsyncTelnetClient;
 mod v60hd_async_client;
 #[cfg(feature = "tokio")]
 pub use v60hd_async_client::AsyncV60HdClient;
+
+#[cfg(feature = "tokio")]
+mod v14k_async_client;
+#[cfg(feature = "tokio")]
+pub use v14k_async_client::AsyncV14kClient;
 
 /// Error type for Telnet client
 #[derive(Debug)]

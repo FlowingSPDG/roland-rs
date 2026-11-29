@@ -1,6 +1,6 @@
 # roland-rs
 
-[![CI](https://github.com/FlowingSPDG/roland-rs/workflows/CI/badge.svg)](https://github.com/FlowingSPDG/roland-rs/actions)
+[![CI](https://github.com/MikanseiLaboratory/roland-rs/workflows/CI/badge.svg)](https://github.com/MikanseiLaboratory/roland-rs/actions)
 [![crates.io](https://img.shields.io/crates/v/roland-rs.svg)](https://crates.io/crates/roland-rs)
 [![docs.rs](https://docs.rs/roland-rs/badge.svg)](https://docs.rs/roland-rs)
 

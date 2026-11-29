@@ -5,7 +5,7 @@ edition.workspace = true
 license.workspace = true
 authors.workspace = true
 description = "Core library for Roland VR-6HD / V-160HD / V-60HD / V-1-4K remote control protocol"
-repository = "https://github.com/FlowingSPDG/roland-rs"
+repository = "https://github.com/MikanseiLaboratory/roland-rs"
 
 [dependencies]
 # no dependencies - pure core implementation
